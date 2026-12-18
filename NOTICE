@@ -1,0 +1,15 @@
+actbridge
+Copyright 2026 Yaowu Tech (DeepSense)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The code agent (src/actbridge/agent/) follows the design of PyRUA-Lean
+(https://github.com/DAGroup-PKU/PyRUA-Lean, Apache-2.0): a language model writes Python against a small robot API
+while the episode runs, objects are located with SAM 3 masks, and motions are sent as joint actions. It is a
+separate implementation; no PyRUA-Lean code or text is included.
+
+SAM 3 (facebook/sam3) is used as released, under its own license; neither its code nor its checkpoint is part of
+this repository.
+
+The kinematic chain in src/actbridge/devices/robodojo_dual_x5.yaml is taken from the X5A.urdf distributed with
+RoboDojo.
